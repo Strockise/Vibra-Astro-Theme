@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# build output and caches
+build/
+dist/
+.cache/
+.strapi/
+.tmp/
+
+# local database and uploaded media (re-created by `npm run seed`)
+.tmp/data.db
+public/uploads/*
+!public/uploads/.gitkeep
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

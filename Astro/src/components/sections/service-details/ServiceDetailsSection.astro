@@ -1,0 +1,28 @@
+---
+import { renderBlocks } from '../../../lib/blocks';
+import type { ServiceEntry } from '../../../lib/content';
+
+interface Props {
+  entry: ServiceEntry;
+}
+const { entry } = Astro.props;
+---
+
+      <section class="service-details-section">
+        <div class="w-layout-blockcontainer main-container is-details w-container">
+          <div class="service-details-contents-wrapper">
+            <div data-w-id="4eb2e7a5-3520-3ad8-f6b9-20de08143471" style="opacity:0;-webkit-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="service-details-header-block">
+              <div class="section-title-block">
+                <h1 class="section-title">{entry.title}</h1>
+              </div>
+              <div class="section-summary-block top-16px">
+                <p class="section-summary">{entry.summary}</p>
+              </div>
+            </div>
+            <div data-w-id="4eb2e7a5-3520-3ad8-f6b9-20de08143478" style="opacity:0;-webkit-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="service-details-image-block">{entry.image && <img src={entry.image.src} srcset={entry.image.srcset} sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px" loading="eager" alt={entry.image.alt} class="service-details-image" />}</div>
+            <div data-w-id="4eb2e7a5-3520-3ad8-f6b9-20de0814347a" style="opacity:0;-webkit-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="service-details-block">
+              <div class="service-details w-richtext" set:html={renderBlocks(entry.content)}></div>
+            </div>
+          </div>
+        </div>
+      </section>

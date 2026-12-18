@@ -1,0 +1,28 @@
+---
+import { renderBlocks } from '../../../lib/blocks';
+import type { BlogEntry } from '../../../lib/content';
+
+interface Props {
+  entry: BlogEntry;
+}
+const { entry } = Astro.props;
+---
+
+      <section class="blog-details-section">
+        <div class="w-layout-blockcontainer main-container w-container">
+          <div class="blog-details-contents-wrapper">
+            <div data-w-id="73af05ee-fd60-2811-002b-2ee9bf94e2d2" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-details-header-block">
+              <div class="section-title-block">
+                <h1 class="section-title">{entry.title}</h1>
+              </div>
+              <div class="section-summary-block top-16px">
+                <p class="section-summary">{entry.summary}</p>
+              </div>
+            </div>
+            <div data-w-id="fa9a6402-f0bd-9bcd-4da6-c4fa995cc71c" style="opacity:0;-webkit-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="blog-details-image-block">{entry.image && <img src={entry.image.src} srcset={entry.image.srcset} sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px" loading="eager" alt="Blog Details Image" class="blog-details-image" />}</div>
+            <div data-w-id="e0fddafe-b3a8-64be-c6d5-cf5b8bf9358a" style="opacity:0;-webkit-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="blog-details-block">
+              <div class="blog-details w-richtext" set:html={renderBlocks(entry.content)}></div>
+            </div>
+          </div>
+        </div>
+      </section>

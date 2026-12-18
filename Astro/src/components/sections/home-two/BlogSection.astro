@@ -1,0 +1,23 @@
+---
+import BlogCard from '../../cards/BlogCard.astro';
+import { getBlogs } from '../../../lib/content';
+
+const items = (await getBlogs()).slice(0, 3);
+---
+
+      <section class="blog-section">
+        <div class="w-layout-blockcontainer main-container w-container">
+          <div class="blog-contets-wrapper">
+            <div class="blog-cards-wrapper w-dyn-list">
+              <div role="list" class="blog-cards-block w-dyn-items">
+                {items.map((item) => <BlogCard blog={item} />)}
+              </div>
+              {items.length === 0 && (
+                <div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>

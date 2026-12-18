@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectDetailsSection from '../../components/sections/project-details/ProjectDetailsSection.astro';
+import CtaSection from '../../components/sections/shared/CtaSection.astro';
+import { getProjects, type ProjectEntry } from '../../lib/content';
+
+/** One page per Strapi project (cause): /projects/<slug> */
+export async function getStaticPaths() {
+  return (await getProjects()).map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props as { entry: ProjectEntry };
+---
+
+<BaseLayout pageId="68f85d36d80be140a875ec56" title={entry.title} description={entry.summary} image={entry.image?.src}>
+  <ProjectDetailsSection entry={entry} />
+  <CtaSection />
+</BaseLayout>

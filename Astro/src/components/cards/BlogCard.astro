@@ -1,0 +1,39 @@
+---
+/**
+ * Blog card with "View" hover link. `home` = Home / Home Two lists (h3, animated item);
+ * `related` = "more posts" list on a blog post (h2). Data comes from the Strapi `blogs` collection.
+ */
+import { formatDate, type BlogEntry } from '../../lib/content';
+
+interface Props {
+  blog: BlogEntry;
+  variant?: 'home' | 'related';
+}
+const { blog, variant = 'home' } = Astro.props;
+const href = `/blogs/${blog.slug}`;
+const Title = variant === 'home' ? 'h3' : 'h2';
+const itemId = variant === 'home' ? '646d8471-e5f0-3ea5-1da7-c0923c534b78' : undefined;
+const linkId = variant === 'home' ? '9d0e296f-5ad9-807d-1732-8fc31b93526a' : '82cf489d-1201-2d21-2996-5e28b2be6adb';
+---
+
+<div data-w-id={itemId} role="listitem" class="blog-card w-dyn-item">
+  <a data-w-id={linkId} href={href} aria-label={blog.title} class="blog-link-wrapper w-inline-block">
+    <div class="blog-image-block">{blog.image && <img src={blog.image.src} loading="lazy" alt="Blog Image" class="blog-image" />}</div>
+    <div class="blog-link-block">
+      <div class="blog-link-icon-block"><img src="/images/blog_arrow_icon.svg" loading="lazy" alt="Blog Link Icon" class="blog-link-icon" /></div>
+      <div class="blog-link-text-block">
+        <p>View</p>
+      </div>
+    </div>
+  </a>
+  <div class="blog-texts-wrapper">
+    <div class="blog-info-block">
+      <p class="blog-info-text">{formatDate(blog.date)}</p>
+      <div class="blog-info-dot"></div>
+      <p class="blog-info-text">{blog.readingTime}</p>
+    </div>
+    <a aria-label="Blog Title Block" href={href} class="blog-title-block w-inline-block">
+      <Title class="blog-title">{blog.title}</Title>
+    </a>
+  </div>
+</div>

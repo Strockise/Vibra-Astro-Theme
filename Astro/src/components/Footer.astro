@@ -1,0 +1,115 @@
+---
+import { linkClass, currentAttrs } from '../lib/links';
+import { getServices, getBlogs } from '../lib/content';
+
+const path = Astro.url.pathname;
+const cls = (href: string, base: string) => linkClass(href, path, base);
+const cur = (href: string) => currentAttrs(href, path);
+// "details" links open the first entry of each Strapi collection
+const serviceHref = `/service/${(await getServices())[0]?.slug ?? ''}`;
+const blogHref = `/blogs/${(await getBlogs())[0]?.slug ?? ''}`;
+---
+
+<section data-w-id="d7337e21-a8dd-67e6-ef3d-8913de9d96b0" class="footer-section">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="footer-content-block">
+      <div class="footer-top-content">
+        <div data-w-id="d7337e21-a8dd-67e6-ef3d-8913de9d96b4" class="footer-contact-info-block">
+          <div class="text-small">Together we rebuild<br>communities after disaster</div>
+          <div class="text-medium">Help families recover after disaster today</div>
+        </div>
+        <div class="footer-links-wrapper">
+          <div data-w-id="d7337e21-a8dd-67e6-ef3d-8913de9d96bc" class="footer-links-item">
+            <a href="/" class={cls("/", "footer-link-block w-inline-block")} {...cur("/")}>
+              <div class="footer-link-text">Home One</div>
+            </a>
+            <a href="/home-two" class={cls("/home-two", "footer-link-block w-inline-block")} {...cur("/home-two")}>
+              <div class="footer-link-text">Home Two</div>
+            </a>
+            <a href="/about-us" class={cls("/about-us", "footer-link-block w-inline-block")} {...cur("/about-us")}>
+              <div class="footer-link-text">About us</div>
+            </a>
+            <a href="/service" class={cls("/service", "footer-link-block w-inline-block")} {...cur("/service")}>
+              <div class="footer-link-text">Service</div>
+            </a>
+            <a href="/blog" class={cls("/blog", "footer-link-block w-inline-block")} {...cur("/blog")}>
+              <div class="footer-link-text">Blog</div>
+            </a>
+          </div>
+          <div data-w-id="d7337e21-a8dd-67e6-ef3d-8913de9d96cc" class="footer-links-item">
+            <a href="/contact" class={cls("/contact", "footer-link-block w-inline-block")} {...cur("/contact")}>
+              <div class="footer-link-text">Contact</div>
+            </a>
+            <a href="/causes" class={cls("/causes", "footer-link-block w-inline-block")} {...cur("/causes")}>
+              <div class="footer-link-text">Causes</div>
+            </a>
+            <a href="/donation" class={cls("/donation", "footer-link-block w-inline-block")} {...cur("/donation")}>
+              <div class="footer-link-text">Donate</div>
+            </a>
+            <a href={blogHref} class={cls(blogHref, "footer-link-block w-inline-block")} {...cur(blogHref)}>
+              <div class="footer-link-text">Blog Details</div>
+            </a>
+            <a href={serviceHref} class={cls(serviceHref, "footer-link-block w-inline-block")} {...cur(serviceHref)}>
+              <div class="footer-link-text">Service Details</div>
+            </a>
+          </div>
+          <div data-w-id="d7337e21-a8dd-67e6-ef3d-8913de9d96d9" class="footer-links-item">
+            <a href="/utilities/style-guide" class={cls("/utilities/style-guide", "footer-link-block w-inline-block")} {...cur("/utilities/style-guide")}>
+              <div class="footer-link-text">Style Guide</div>
+            </a>
+            <a href="/utilities/changelog" class={cls("/utilities/changelog", "footer-link-block w-inline-block")} {...cur("/utilities/changelog")}>
+              <div class="footer-link-text">Changelog</div>
+            </a>
+            <a href="/utilities/license" class={cls("/utilities/license", "footer-link-block w-inline-block")} {...cur("/utilities/license")}>
+              <div class="footer-link-text">License</div>
+            </a>
+            <a href="/404" class={cls("/404", "footer-link-block w-inline-block")} {...cur("/404")}>
+              <div class="footer-link-text">404 Page</div>
+            </a>
+            <a href="/401" class={cls("/401", "footer-link-block w-inline-block")} {...cur("/401")}>
+              <div class="footer-link-text">401 Page</div>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom-content">
+        <div data-w-id="d7337e21-a8dd-67e6-ef3d-8913de9d96ea" class="footer-brand-block">
+          <div class="footer-brand-text">Vibra<br>Helping.</div>
+        </div>
+        <div data-w-id="d7337e21-a8dd-67e6-ef3d-8913de9d96ef" class="footer-community-block">
+          <div class="body-text-large">Social media</div>
+          <div class="footer-community-links-wrap">
+            <a href="https://x.com" class="footer-community-link-block w-inline-block">
+              <div class="footer-community-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 21 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16.368 0H19.4202L12.7535 7.21556L20.625 17H14.4403L9.62098 11.0689L4.07882 17H1.02661L8.1752 9.29333L0.625 0H6.97038L11.3479 5.44L16.368 0ZM15.2836 15.2622H16.9704L6.04669 1.62444H4.1993L15.2836 15.2622Z" fill="currentColor"></path>
+                </svg></div>
+            </a>
+            <a href="https://facebook.com" class="footer-community-link-block w-inline-block">
+              <div class="footer-community-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 11 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5.41992 18.9141C6.01148 18.914 6.59248 18.8685 7.16016 18.7822V10.5205H9.89551L10.3887 7.28027H7.16016V4.97949C7.16017 4.50042 7.27635 4.01636 7.58887 3.65137C7.90354 3.28407 8.4066 3.0498 9.15137 3.0498H10.5391V0.303711C10.501 0.297619 10.4487 0.288943 10.3838 0.279297C10.2391 0.257789 10.0322 0.228897 9.78613 0.200195C9.29368 0.142771 8.6434 0.0859649 8.00879 0.0859375C6.69139 0.0859375 5.61088 0.488454 4.86035 1.24707C4.10988 2.00572 3.6788 3.13046 3.67871 4.59277V7.28027H0.710938V10.5205H3.67871V18.7822C4.24657 18.8685 4.82816 18.9141 5.41992 18.9141Z" fill="currentColor" stroke="currentColor" stroke-width="0.171667"></path>
+                </svg></div>
+            </a>
+            <a href="https://instagram.com" class="footer-community-link-block w-inline-block">
+              <div class="footer-community-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M2.875 12C2.875 7.52166 2.875 5.28249 4.26624 3.89124C5.65749 2.5 7.89666 2.5 12.375 2.5C16.8533 2.5 19.0925 2.5 20.4838 3.89124C21.875 5.28249 21.875 7.52166 21.875 12C21.875 16.4783 21.875 18.7175 20.4838 20.1088C19.0925 21.5 16.8533 21.5 12.375 21.5C7.89666 21.5 5.65749 21.5 4.26624 20.1088C2.875 18.7175 2.875 16.4783 2.875 12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+                  <path d="M16.875 12C16.875 14.4853 14.8603 16.5 12.375 16.5C9.88972 16.5 7.875 14.4853 7.875 12C7.875 9.51472 9.88972 7.5 12.375 7.5C14.8603 7.5 16.875 9.51472 16.875 12Z" stroke="white" stroke-width="1.5"></path>
+                  <path d="M17.884 6.5H17.875" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg></div>
+            </a>
+            <a href="https://linkedin.com" class="footer-community-link-block w-inline-block">
+              <div class="footer-community-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8.9364 8.99335V15.0234H5.57031V4.45017H8.77119V6.39135H8.88821C9.12225 5.74429 9.5215 5.2372 10.086 4.87007C10.6504 4.49836 11.3227 4.3125 12.1029 4.3125C12.8463 4.3125 13.491 4.48 14.0371 4.815C14.5878 5.14542 15.0146 5.60891 15.3175 6.20549C15.625 6.79748 15.7764 7.49043 15.7718 8.28434V15.0234H12.4057V8.94517C12.4103 8.35777 12.2612 7.89886 11.9583 7.56845C11.66 7.23803 11.2447 7.07283 10.7124 7.07283C10.359 7.07283 10.047 7.15084 9.7762 7.30687C9.51003 7.45831 9.30352 7.67629 9.15667 7.96081C9.01441 8.24533 8.94098 8.58951 8.9364 8.99335Z" fill="currentColor"></path>
+                  <path d="M0.0647391 15.02V4.44681H3.43082V15.02H0.0647391ZM1.75122 3.21465C1.27855 3.21465 0.872416 3.05862 0.532824 2.74656C0.193233 2.42991 0.0234375 2.04902 0.0234375 1.60388C0.0234375 1.16333 0.193233 0.787026 0.532824 0.474969C0.872416 0.158323 1.27855 0 1.75122 0C2.22849 0 2.63462 0.158323 2.96962 0.474969C3.30921 0.787026 3.47901 1.16333 3.47901 1.60388C3.47901 2.04902 3.30921 2.42991 2.96962 2.74656C2.63462 3.05862 2.22849 3.21465 1.75122 3.21465Z" fill="currentColor"></path>
+                </svg></div>
+            </a>
+          </div>
+          <div class="footer-bottom-text">
+            <div class="body-text-default">Design by <a href="https://glimix.studio" class="link-span">Glimix Studio</a> - Powered by <a href="https://astro.build" class="link-span">Astro</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bg"></div>
+</section>

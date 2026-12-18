@@ -1,0 +1,28 @@
+---
+/** "More posts" under a blog post: the three newest other posts. */
+import BlogCard from '../../cards/BlogCard.astro';
+import { getBlogs } from '../../../lib/content';
+
+interface Props {
+  /** Slug of the post being shown (left out of the list). */
+  current: string;
+}
+const posts = (await getBlogs()).filter((b) => b.slug !== Astro.props.current).slice(0, 3);
+---
+
+      <section class="blog-section">
+        <div class="w-layout-blockcontainer main-container w-container">
+          <div class="blog-contets-wrapper">
+            <div class="blog-cards-wrapper w-dyn-list">
+              <div role="list" class="blog-cards-block w-dyn-items">
+                {posts.map((item) => <BlogCard blog={item} variant="related" />)}
+              </div>
+              {posts.length === 0 && (
+                <div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>

@@ -1,0 +1,61 @@
+---
+/** Cause card with funding progress (Causes page). Data comes from the Strapi `projects` collection. */
+import type { ProjectEntry } from '../../lib/content';
+
+interface Props {
+  project: ProjectEntry;
+}
+const { project } = Astro.props;
+---
+
+<div data-w-id="1aeff5a9-4850-d068-b90b-50b41b74213e" role="listitem" class="project-card w-dyn-item">
+  <div style="opacity:0" class="project-card-header-block">
+    <div class="project-card-image-block">{project.image && <img src={project.image.src} srcset={project.image.srcset} sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px" loading="lazy" alt="Project Image" class="project-image" />}</div>
+    <div class="project-info-wrapper">
+      <div class="project-info-contents-wrapper">
+        <div class="project-pregress-bar-block">
+          <div style="width:0%" class="project-pregress-bar"></div>
+        </div>
+        <div class="project-info-block">
+          <div class="project-info-texts-block">
+            <h2 class="project-info-text">Raised: </h2>
+            <h3 class="project-info-text">{project.raised}</h3>
+            <h4 class="project-info-text">/</h4>
+            <h4 class="project-info-text">{project.goal}</h4>
+          </div>
+          <div class="project-info-texts-block">
+            <h4 class="project-info-text">{project.progress}</h4>
+            <h4 class="project-info-text">%</h4>
+          </div>
+        </div>
+      </div>
+      <div class="project-info-blurr"></div>
+    </div>
+  </div>
+  <div class="project-card-contents-wrapper">
+    <div class="project-card-info-header-block">
+      <div style="-webkit-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-card-title-block">
+        <h2 class="project-card-title">{project.title}</h2>
+      </div>
+      <div style="-webkit-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-card-summary-block">
+        <p class="project-summary">{project.summary}</p>
+      </div>
+    </div>
+    <div style="-webkit-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 30%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-card-buttons-block">
+      <a href={`/projects/${project.slug}`} class="secondary-button w-inline-block">
+        <div class="button-text">View details</div>
+      </a>
+      <a data-w-id="c94e94f5-8955-e603-6726-b54e71d3fe41" href="/donation" class="primary-button w-inline-block">
+        <div class="button-text-block">
+          <div class="button-text">Donate Now</div>
+        </div>
+        <div class="arrow-link-block">
+          <div class="arrow-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0.249994 9.00001L16.25 9.00001M16.25 9.00001L8.25 17M16.25 9.00001L8.25 1" stroke="currentColor" stroke-width="1.5"></path>
+            </svg></div>
+        </div>
+        <div class="button-arrow-bg"></div>
+      </a>
+    </div>
+  </div>
+</div>

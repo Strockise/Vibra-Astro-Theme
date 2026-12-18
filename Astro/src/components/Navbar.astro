@@ -1,0 +1,145 @@
+---
+/**
+ * Site header. `variant="home"` is the transparent header used on the two home pages and About
+ * (component variant); `base` is the solid header used everywhere else.
+ */
+import { linkClass, currentAttrs } from '../lib/links';
+import { getServices, getProjects, getBlogs } from '../lib/content';
+
+interface Props {
+  variant?: 'home' | 'base';
+}
+const { variant = 'base' } = Astro.props;
+const v = variant === 'home' ? ' w-variant-0d32eac3-57ca-ea79-b618-296f3b18f2c9' : '';
+const path = Astro.url.pathname;
+const cls = (href: string, base: string) => linkClass(href, path, base);
+const cur = (href: string) => currentAttrs(href, path);
+// "details" links open the first entry of each Strapi collection
+const serviceHref = `/service/${(await getServices())[0]?.slug ?? ''}`;
+const projectHref = `/projects/${(await getProjects())[0]?.slug ?? ''}`;
+const blogHref = `/blogs/${(await getBlogs())[0]?.slug ?? ''}`;
+---
+
+<div data-wf--navbar--variant={variant} class={`navbar-wrapper${v}`}>
+  <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease-out-quart" data-easing2="ease" role="banner" class="navbar w-nav">
+    <div class="main-container w-container">
+      <div class="navbar-content-block">
+        <a href="/" aria-label="Home" class="navbar-brand-block w-nav-brand"><img loading="lazy" src="/images/Navbar-Brand.svg" alt="" class={`navbar-brand-image${v}`}><img loading="lazy" src="/images/Navbar-White.svg" alt="" class={`navbar-brand-image${v} white`}></a>
+        <nav role="navigation" class="nav-menu-block w-nav-menu">
+          <div class="nav-menu-content">
+            <div data-delay="500" data-hover="false" class={`nav-link${v} is-dropdown w-dropdown`}>
+              <div class={`dropdown-toggle${v} w-dropdown-toggle`}>
+                <div class="nav-link-block">
+                  <div class="nav-link-text">Home</div>
+                  <div aria-label="dropdown-icon" class={`dropdown-icon${v} w-embed`}><svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none">
+                      <path d="M0.941406 1.00008L6.23431 6.29297C6.56761 6.62631 6.73431 6.79297 6.94141 6.79297C7.14851 6.79297 7.31521 6.62631 7.64851 6.29297L12.9414 1.00008" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </div>
+                <div class={`nav-link-liner${v}`}></div>
+              </div>
+              <nav class={`nav-dropdown-list is-home${v} w-dropdown-list`}>
+                <div class="dropdown-main">
+                  <div class={`dropdown-menu-wrapper${v}`}>
+                    <div class="drop-down-menu-block home">
+                      <div class="dropdown-link-single-block">
+                        <div class="dropdown-links-block">
+                          <a href="/" class={cls("/", "nav-dropdown-link w-dropdown-link")} {...cur("/")}>Home One</a>
+                          <a href="/home-two" class={cls("/home-two", "nav-dropdown-link w-dropdown-link")} {...cur("/home-two")}>Home Two</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            <a href="/about-us" class={`nav-link${v} w-inline-block`} class={cls("/about-us", "")} {...cur("/about-us")}>
+              <div class="nav-link-text">About</div>
+              <div class={`nav-link-liner${v}`}></div>
+            </a>
+            <a href="/service" class={`nav-link${v} w-inline-block`} class={cls("/service", "")} {...cur("/service")}>
+              <div class="nav-link-text">Service</div>
+              <div class={`nav-link-liner${v}`}></div>
+            </a>
+            <div data-delay="500" data-hover="false" class={`nav-link${v} is-dropdown w-dropdown`}>
+              <div class={`dropdown-toggle${v} w-dropdown-toggle`}>
+                <div class="nav-link-block">
+                  <div class="nav-link-text">Pages</div>
+                  <div aria-label="dropdown-icon" class={`dropdown-icon${v} w-embed`}><svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none">
+                      <path d="M0.941406 1.00008L6.23431 6.29297C6.56761 6.62631 6.73431 6.79297 6.94141 6.79297C7.14851 6.79297 7.31521 6.62631 7.64851 6.29297L12.9414 1.00008" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </div>
+                <div class={`nav-link-liner${v}`}></div>
+              </div>
+              <nav class={`nav-dropdown-list is-pages${v} w-dropdown-list`}>
+                <div class="dropdown-main">
+                  <div class={`dropdown-menu-wrapper${v}`}>
+                    <div class="drop-down-menu-block">
+                      <div class="dropdown-link-single-block">
+                        <div class="dropdown-inner-header-block">
+                          <div class="nav-menu-title">Pages</div>
+                          <div class="nav-dropdown-liner"></div>
+                        </div>
+                        <div class="dropdown-links-block">
+                          <a href="/service" class={cls("/service", "nav-dropdown-link w-dropdown-link")} {...cur("/service")}>Service</a>
+                          <a href="/causes" class={cls("/causes", "nav-dropdown-link w-dropdown-link")} {...cur("/causes")}>Projects</a>
+                          <a href="/donation" class={cls("/donation", "nav-dropdown-link w-dropdown-link")} {...cur("/donation")}>Donation</a>
+                          <a href="/blog" class={cls("/blog", "nav-dropdown-link w-dropdown-link")} {...cur("/blog")}>Blog</a>
+                          <a href="/contact" class={cls("/contact", "nav-dropdown-link w-dropdown-link")} {...cur("/contact")}>Contact</a>
+                        </div>
+                      </div>
+                      <div class="dropdown-link-single-block">
+                        <div class="dropdown-inner-header-block">
+                          <div class="nav-menu-title">Cms</div>
+                          <div class="nav-dropdown-liner"></div>
+                        </div>
+                        <div class="dropdown-links-block">
+                          <a href={serviceHref} class={cls(serviceHref, "nav-dropdown-link w-dropdown-link")} {...cur(serviceHref)}>Service Details</a>
+                          <a href={projectHref} class={cls(projectHref, "nav-dropdown-link w-dropdown-link")} {...cur(projectHref)}>Projects Details</a>
+                          <a href={blogHref} class={cls(blogHref, "nav-dropdown-link w-dropdown-link")} {...cur(blogHref)}>Blogs Details</a>
+                        </div>
+                      </div>
+                      <div class="dropdown-link-single-block">
+                        <div class="dropdown-inner-header-block">
+                          <div class="nav-menu-title">Utility</div>
+                          <div class="nav-dropdown-liner"></div>
+                        </div>
+                        <div class="dropdown-links-block">
+                          <a href="/utilities/style-guide" class={cls("/utilities/style-guide", "nav-dropdown-link w-dropdown-link")} {...cur("/utilities/style-guide")}>Style Guide</a>
+                          <a href="/utilities/license" class={cls("/utilities/license", "nav-dropdown-link w-dropdown-link")} {...cur("/utilities/license")}>Licenses</a>
+                          <a href="/utilities/changelog" class={cls("/utilities/changelog", "nav-dropdown-link w-dropdown-link")} {...cur("/utilities/changelog")}>Changelog</a>
+                          <a href="/401" class={cls("/401", "nav-dropdown-link w-dropdown-link")} {...cur("/401")}>401</a>
+                          <a href="/404" class={cls("/404", "nav-dropdown-link w-dropdown-link")} {...cur("/404")}>404</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            <a href="/blog" class={`nav-link${v} w-inline-block`} class={cls("/blog", "")} {...cur("/blog")}>
+              <div class="nav-link-text">Blog</div>
+              <div class={`nav-link-liner${v}`}></div>
+            </a>
+          </div>
+        </nav>
+        <div class="navbar-buttons-wrapper">
+          <a data-w-id="e406caa4-eb58-e047-d987-5e8fa9e78ca4" href="/donation" class={`primary-button mobile-none${v} w-inline-block`} class={cls("/donation", "")} {...cur("/donation")}>
+            <div class="button-text-block">
+              <div class="button-text">Donate Now</div>
+            </div>
+            <div class="arrow-link-block">
+              <div class="arrow-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M0.249994 9.00001L16.25 9.00001M16.25 9.00001L8.25 17M16.25 9.00001L8.25 1" stroke="currentColor" stroke-width="1.5"></path>
+                </svg></div>
+            </div>
+            <div class="button-arrow-bg"></div>
+          </a>
+          <div class="menu-button w-nav-button">
+            <div class="w-icon-nav-menu"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class={`navbar-height${v}`}></div>
+</div>

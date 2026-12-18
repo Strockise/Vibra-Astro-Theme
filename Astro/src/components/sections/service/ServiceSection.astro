@@ -1,0 +1,30 @@
+---
+import ServiceItem from '../../cards/ServiceItem.astro';
+import { getServices } from '../../../lib/content';
+
+const items = await getServices();;
+---
+
+      <section class="service-section">
+        <div class="w-layout-blockcontainer main-container w-container">
+          <div class="service-contents-wrapper">
+            <div class="section-header-block">
+              <div class="section-title-block max-width margin-top">
+                <h2 class="section-title">Your donation powers life-changing services</h2>
+              </div>
+            </div>
+            <div class="service-wrapper">
+              <div class="service-items-wrapper w-dyn-list">
+                <div role="list" class="service-items-block w-dyn-items">
+                  {items.map((item) => <ServiceItem service={item} />)}
+                </div>
+                {items.length === 0 && (
+                  <div class="w-dyn-empty">
+                    <div>No items found.</div>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>

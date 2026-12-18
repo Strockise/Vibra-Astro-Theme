@@ -1,0 +1,13 @@
+{
+  "site": {
+    "name": "Vibra",
+    "title": "Vibra - Disaster Relief & Nonprofit Astro Theme",
+    "description": "Vibra is a modern Astro theme for disaster relief and nonprofit organizations, built to raise donations, share real stories and showcase relief programs.",
+    "ogImage": "/images/open-graph-image.png",
+    "language": "en"
+  },
+  "forms": {
+    "_comment": "POST endpoint for every form (e.g. a Formspree, Basin or Getform URL). Leave empty to show the success message without sending (demo mode).",
+    "endpoint": ""
+  }
+}

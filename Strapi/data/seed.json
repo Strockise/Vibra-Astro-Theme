@@ -1,0 +1,4794 @@
+{
+  "services": [
+    {
+      "title": "Education grants",
+      "slug": "education-grants",
+      "order": 1,
+      "summary": "Providing education grants to disaster-affected children and youth for learning, supplies, and brighter futures.",
+      "image": "Frame-2147226133.jpg",
+      "thumbnail": "Service-Card-Thumbnail-1.png",
+      "icon": "backpack-02-1.svg",
+      "iconHover": "backpack-02.svg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that education is a powerful tool for breaking the cycle of poverty and rebuilding stronger communities. Our education grants provide financial support to children and adults affected by disasters, ensuring they can continue learning despite challenging circumstances."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Education Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen’s Education Support programs provide children and adults affected by disasters with the resources and opportunities they need to continue learning. From scholarships and school supplies to vocational training and skill development, we ensure education continues despite crises"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Scholarships for children"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides financial support for school fees, uniforms, and learning supplies to children affected by disasters. By covering these essential needs, we ensure that every child can continue their education without interruption, gain knowledge, and build skills for a brighter future, even in challenging circumstances"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why Education Grants Matter"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Prevents students from dropping out due to financial challenges after emergencies."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Grants ensure that disaster-hit communities don’t lose access to critical learning opportunities."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Supporting education creates long-term impact, fostering resilience and hope."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Creates pathways for employment, entrepreneurship, and economic self-sufficiency."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Provides children with school fees, uniforms, and supplies after disaster strikes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Encourages families to prioritize education even during challenging times."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What we offer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides comprehensive education support to disaster-affected children and adults. We offer scholarships for school fees, uniforms, and supplies, along with vocational training and skill development programs. Our initiatives include mentorship, higher education support, and community learning centers, ensuring continuous learning and growth"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How you can help"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can make a lasting difference by supporting Daxen’s education programs. Your donation helps provide scholarships, school supplies, uniforms, and learning resources to children and adults affected by disasters. By contributing, you enable access to vocational training, mentorship"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Food & essentials",
+      "slug": "food-essentials",
+      "order": 2,
+      "summary": "We provide food and supplies to disaster-affected families, ensuring nourishment and basic necessities for survival and recovery.\"",
+      "image": "Frame-2147226134.jpg",
+      "thumbnail": "Service-Card-Thumbnail-2.png",
+      "icon": "organic-food-1.svg",
+      "iconHover": "organic-food.svg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that education is a powerful tool for breaking the cycle of poverty and rebuilding stronger communities. Our education grants provide financial support to children and adults affected by disasters, ensuring they can continue learning despite challenging circumstances."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Education Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen’s Education Support programs provide children and adults affected by disasters with the resources and opportunities they need to continue learning. From scholarships and school supplies to vocational training and skill development, we ensure education continues despite crises"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Scholarships for children"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides financial support for school fees, uniforms, and learning supplies to children affected by disasters. By covering these essential needs, we ensure that every child can continue their education without interruption, gain knowledge, and build skills for a brighter future, even in challenging circumstances"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why Education Grants Matter"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Prevents students from dropping out due to financial challenges after emergencies."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Grants ensure that disaster-hit communities don’t lose access to critical learning opportunities."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Supporting education creates long-term impact, fostering resilience and hope."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Creates pathways for employment, entrepreneurship, and economic self-sufficiency."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Provides children with school fees, uniforms, and supplies after disaster strikes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Encourages families to prioritize education even during challenging times."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What we offer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides comprehensive education support to disaster-affected children and adults. We offer scholarships for school fees, uniforms, and supplies, along with vocational training and skill development programs. Our initiatives include mentorship, higher education support, and community learning centers, ensuring continuous learning and growth"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How you can help"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can make a lasting difference by supporting Daxen’s education programs. Your donation helps provide scholarships, school supplies, uniforms, and learning resources to children and adults affected by disasters. By contributing, you enable access to vocational training, mentorship"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Medical Assistance",
+      "slug": "medical-assistance",
+      "order": 3,
+      "summary": "\"Providing medical care and mental health support to help disaster-affected communities recover safely.\"",
+      "image": "Frame-2147226135.jpg",
+      "thumbnail": "Service-Card-Thumbnail-3.png",
+      "icon": "ambulance-1.svg",
+      "iconHover": "ambulance.svg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that education is a powerful tool for breaking the cycle of poverty and rebuilding stronger communities. Our education grants provide financial support to children and adults affected by disasters, ensuring they can continue learning despite challenging circumstances."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Education Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen’s Education Support programs provide children and adults affected by disasters with the resources and opportunities they need to continue learning. From scholarships and school supplies to vocational training and skill development, we ensure education continues despite crises"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Scholarships for children"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides financial support for school fees, uniforms, and learning supplies to children affected by disasters. By covering these essential needs, we ensure that every child can continue their education without interruption, gain knowledge, and build skills for a brighter future, even in challenging circumstances"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why Education Grants Matter"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Prevents students from dropping out due to financial challenges after emergencies."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Grants ensure that disaster-hit communities don’t lose access to critical learning opportunities."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Supporting education creates long-term impact, fostering resilience and hope."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Creates pathways for employment, entrepreneurship, and economic self-sufficiency."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Provides children with school fees, uniforms, and supplies after disaster strikes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Encourages families to prioritize education even during challenging times."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What we offer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides comprehensive education support to disaster-affected children and adults. We offer scholarships for school fees, uniforms, and supplies, along with vocational training and skill development programs. Our initiatives include mentorship, higher education support, and community learning centers, ensuring continuous learning and growth"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How you can help"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can make a lasting difference by supporting Daxen’s education programs. Your donation helps provide scholarships, school supplies, uniforms, and learning resources to children and adults affected by disasters. By contributing, you enable access to vocational training, mentorship"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ongoing disaster aid",
+      "slug": "ongoing-disaster-aid",
+      "order": 4,
+      "summary": "Providing food, shelter, water, medical aid, and essentials to help disaster-affected families recover and rebuild.\"",
+      "image": "Frame-2147226136.jpg",
+      "thumbnail": "Service-Card-Thumbnail-4.png",
+      "icon": "siri-1.svg",
+      "iconHover": "siri.svg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that education is a powerful tool for breaking the cycle of poverty and rebuilding stronger communities. Our education grants provide financial support to children and adults affected by disasters, ensuring they can continue learning despite challenging circumstances."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Education Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen’s Education Support programs provide children and adults affected by disasters with the resources and opportunities they need to continue learning. From scholarships and school supplies to vocational training and skill development, we ensure education continues despite crises"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Scholarships for children"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides financial support for school fees, uniforms, and learning supplies to children affected by disasters. By covering these essential needs, we ensure that every child can continue their education without interruption, gain knowledge, and build skills for a brighter future, even in challenging circumstances"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Why Education Grants Matter"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Prevents students from dropping out due to financial challenges after emergencies."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Grants ensure that disaster-hit communities don’t lose access to critical learning opportunities."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Supporting education creates long-term impact, fostering resilience and hope."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Creates pathways for employment, entrepreneurship, and economic self-sufficiency."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Provides children with school fees, uniforms, and supplies after disaster strikes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Encourages families to prioritize education even during challenging times."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "What we offer"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Daxen provides comprehensive education support to disaster-affected children and adults. We offer scholarships for school fees, uniforms, and supplies, along with vocational training and skill development programs. Our initiatives include mentorship, higher education support, and community learning centers, ensuring continuous learning and growth"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How you can help"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can make a lasting difference by supporting Daxen’s education programs. Your donation helps provide scholarships, school supplies, uniforms, and learning resources to children and adults affected by disasters. By contributing, you enable access to vocational training, mentorship"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Hurricane hesponse",
+      "slug": "hurricane-hesponse",
+      "summary": "Rapid, life-saving aid during hurricanes—providing shelter, food, clean water, medical care, and long-term support to rebuild resilient communities.",
+      "image": "project_image_one.webp",
+      "raised": "$12,000",
+      "goal": "$20,000",
+      "progress": 70,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Description"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricanes often leave a trail of destruction—displacing families, damaging infrastructure, and disrupting daily life. Daxen’s response teams quickly reach affected areas, providing life-saving essentials such as food, water, shelter, and medical care, helping communities recover safely and rebuild with hope."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Relief for community"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We coordinate safe and efficient evacuations for communities at risk, ensuring families reach secure locations quickly during hurricanes and disasters."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We deliver emergency food and clean drinking water to displaced families, ensuring essential nutrition and hydration during disaster situations."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our teams provide urgent medical care, treat injuries and illnesses, and offer mental health support to disaster-affected individuals and families."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We repair damaged homes, clear debris, restore roads and utilities, and rebuild essential community structures to support long-term recovery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricane hesponse"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our dedicated response teams reach disaster zones within hours, delivering life-saving essentials like food, water, shelter, and urgent medical care. By partnering with trusted local networks, we work swiftly to clear debris, restore electricity and clean water, and reopen critical services—helping affected families recover faster and rebuild their lives with safety, dignity, and renewed hope for the future."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Recovery Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Resilience & Recovery Support focuses on helping disaster-affected communities rebuild stronger. We provide housing repairs, restore vital services, and create livelihood opportunities. Mental health counseling and skill training empower survivors to recover emotionally and economically. By fostering resilience and preparedness, we ensure communities are better equipped to withstand future crises and thrive beyond recovery."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How You Can Help:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Donate:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Your contributions directly support our food distribution programs and sustainable farming initiatives."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Support relief:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Help communities recover and rebuild by donating, volunteering, or spreading awareness"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fundraise:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Start a fundraiser to help feed those in need by raising money or collecting food donations from your community."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Share Support:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Spread the word to raise awareness, inspire support, and boost relief efforts for those in urgent need."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education grants",
+      "slug": "education-grants",
+      "summary": "We offer education grants to children and young adults impacted by disasters, ensuring access to quality learning, school supplies, and opportunities for a brighter, more secure future.",
+      "image": "project_image_two.webp",
+      "raised": "$8,000",
+      "goal": "$15,000",
+      "progress": 55,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Description"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricanes often leave a trail of destruction—displacing families, damaging infrastructure, and disrupting daily life. Daxen’s response teams quickly reach affected areas, providing life-saving essentials such as food, water, shelter, and medical care, helping communities recover safely and rebuild with hope."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Relief for community"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We coordinate safe and efficient evacuations for communities at risk, ensuring families reach secure locations quickly during hurricanes and disasters."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We deliver emergency food and clean drinking water to displaced families, ensuring essential nutrition and hydration during disaster situations."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our teams provide urgent medical care, treat injuries and illnesses, and offer mental health support to disaster-affected individuals and families."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We repair damaged homes, clear debris, restore roads and utilities, and rebuild essential community structures to support long-term recovery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricane hesponse"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our dedicated response teams reach disaster zones within hours, delivering life-saving essentials like food, water, shelter, and urgent medical care. By partnering with trusted local networks, we work swiftly to clear debris, restore electricity and clean water, and reopen critical services—helping affected families recover faster and rebuild their lives with safety, dignity, and renewed hope for the future."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Recovery Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Resilience & Recovery Support focuses on helping disaster-affected communities rebuild stronger. We provide housing repairs, restore vital services, and create livelihood opportunities. Mental health counseling and skill training empower survivors to recover emotionally and economically. By fostering resilience and preparedness, we ensure communities are better equipped to withstand future crises and thrive beyond recovery."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How You Can Help:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Donate:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Your contributions directly support our food distribution programs and sustainable farming initiatives."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Support relief:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Help communities recover and rebuild by donating, volunteering, or spreading awareness"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fundraise:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Start a fundraiser to help feed those in need by raising money or collecting food donations from your community."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Share Support:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Spread the word to raise awareness, inspire support, and boost relief efforts for those in urgent need."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Food & essentials",
+      "slug": "food-essentials",
+      "summary": "We deliver essential food and supplies to families affected by disasters, ensuring they have nourishment, hygiene items, and basic necessities to survive and recover.",
+      "image": "project_image_three.webp",
+      "raised": "$20,000",
+      "goal": "$25,000",
+      "progress": 70,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Description"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricanes often leave a trail of destruction—displacing families, damaging infrastructure, and disrupting daily life. Daxen’s response teams quickly reach affected areas, providing life-saving essentials such as food, water, shelter, and medical care, helping communities recover safely and rebuild with hope."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Relief for community"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We coordinate safe and efficient evacuations for communities at risk, ensuring families reach secure locations quickly during hurricanes and disasters."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We deliver emergency food and clean drinking water to displaced families, ensuring essential nutrition and hydration during disaster situations."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our teams provide urgent medical care, treat injuries and illnesses, and offer mental health support to disaster-affected individuals and families."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We repair damaged homes, clear debris, restore roads and utilities, and rebuild essential community structures to support long-term recovery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricane hesponse"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our dedicated response teams reach disaster zones within hours, delivering life-saving essentials like food, water, shelter, and urgent medical care. By partnering with trusted local networks, we work swiftly to clear debris, restore electricity and clean water, and reopen critical services—helping affected families recover faster and rebuild their lives with safety, dignity, and renewed hope for the future."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Recovery Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Resilience & Recovery Support focuses on helping disaster-affected communities rebuild stronger. We provide housing repairs, restore vital services, and create livelihood opportunities. Mental health counseling and skill training empower survivors to recover emotionally and economically. By fostering resilience and preparedness, we ensure communities are better equipped to withstand future crises and thrive beyond recovery."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How You Can Help:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Donate:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Your contributions directly support our food distribution programs and sustainable farming initiatives."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Support relief:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Help communities recover and rebuild by donating, volunteering, or spreading awareness"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fundraise:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Start a fundraiser to help feed those in need by raising money or collecting food donations from your community."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Share Support:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Spread the word to raise awareness, inspire support, and boost relief efforts for those in urgent need."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Medical Assistance",
+      "slug": "medical-assistance",
+      "summary": "We provide urgent medical care, treat injuries and illnesses, and offer mental health support to disaster-affected individuals, helping communities recover and rebuild safely.",
+      "image": "project_image_four.webp",
+      "raised": "$3,000",
+      "goal": "$10,000",
+      "progress": 75,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Description"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricanes often leave a trail of destruction—displacing families, damaging infrastructure, and disrupting daily life. Daxen’s response teams quickly reach affected areas, providing life-saving essentials such as food, water, shelter, and medical care, helping communities recover safely and rebuild with hope."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Relief for community"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We coordinate safe and efficient evacuations for communities at risk, ensuring families reach secure locations quickly during hurricanes and disasters."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We deliver emergency food and clean drinking water to displaced families, ensuring essential nutrition and hydration during disaster situations."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our teams provide urgent medical care, treat injuries and illnesses, and offer mental health support to disaster-affected individuals and families."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We repair damaged homes, clear debris, restore roads and utilities, and rebuild essential community structures to support long-term recovery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricane hesponse"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our dedicated response teams reach disaster zones within hours, delivering life-saving essentials like food, water, shelter, and urgent medical care. By partnering with trusted local networks, we work swiftly to clear debris, restore electricity and clean water, and reopen critical services—helping affected families recover faster and rebuild their lives with safety, dignity, and renewed hope for the future."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Recovery Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Resilience & Recovery Support focuses on helping disaster-affected communities rebuild stronger. We provide housing repairs, restore vital services, and create livelihood opportunities. Mental health counseling and skill training empower survivors to recover emotionally and economically. By fostering resilience and preparedness, we ensure communities are better equipped to withstand future crises and thrive beyond recovery."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How You Can Help:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Donate:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Your contributions directly support our food distribution programs and sustainable farming initiatives."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Support relief:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Help communities recover and rebuild by donating, volunteering, or spreading awareness"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fundraise:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Start a fundraiser to help feed those in need by raising money or collecting food donations from your community."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Share Support:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Spread the word to raise awareness, inspire support, and boost relief efforts for those in urgent need."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ongoing disaster Aid",
+      "slug": "ongoing-disaster-aid",
+      "summary": "Providing food, shelter, clean water, medical aid, and essential supplies to affected families, bringing comfort and hope while helping communities recover and rebuild.",
+      "image": "project_image_five.webp",
+      "raised": "$13,000",
+      "goal": "$16,000",
+      "progress": 45,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Description"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricanes often leave a trail of destruction—displacing families, damaging infrastructure, and disrupting daily life. Daxen’s response teams quickly reach affected areas, providing life-saving essentials such as food, water, shelter, and medical care, helping communities recover safely and rebuild with hope."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Relief for community"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We coordinate safe and efficient evacuations for communities at risk, ensuring families reach secure locations quickly during hurricanes and disasters."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We deliver emergency food and clean drinking water to displaced families, ensuring essential nutrition and hydration during disaster situations."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our teams provide urgent medical care, treat injuries and illnesses, and offer mental health support to disaster-affected individuals and families."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We repair damaged homes, clear debris, restore roads and utilities, and rebuild essential community structures to support long-term recovery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricane hesponse"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our dedicated response teams reach disaster zones within hours, delivering life-saving essentials like food, water, shelter, and urgent medical care. By partnering with trusted local networks, we work swiftly to clear debris, restore electricity and clean water, and reopen critical services—helping affected families recover faster and rebuild their lives with safety, dignity, and renewed hope for the future."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Recovery Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Resilience & Recovery Support focuses on helping disaster-affected communities rebuild stronger. We provide housing repairs, restore vital services, and create livelihood opportunities. Mental health counseling and skill training empower survivors to recover emotionally and economically. By fostering resilience and preparedness, we ensure communities are better equipped to withstand future crises and thrive beyond recovery."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How You Can Help:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Donate:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Your contributions directly support our food distribution programs and sustainable farming initiatives."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Support relief:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Help communities recover and rebuild by donating, volunteering, or spreading awareness"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fundraise:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Start a fundraiser to help feed those in need by raising money or collecting food donations from your community."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Share Support:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Spread the word to raise awareness, inspire support, and boost relief efforts for those in urgent need."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Clean water supply",
+      "slug": "clean-water-supply",
+      "summary": "Providing food, shelter, clean water, medical aid, and essential supplies to affected families, bringing comfort and hope while helping communities recover and rebuild.",
+      "image": "project_image_six.webp",
+      "raised": "$8,000",
+      "goal": "$18,000",
+      "progress": 39,
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Description"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricanes often leave a trail of destruction—displacing families, damaging infrastructure, and disrupting daily life. Daxen’s response teams quickly reach affected areas, providing life-saving essentials such as food, water, shelter, and medical care, helping communities recover safely and rebuild with hope."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Relief for community"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We coordinate safe and efficient evacuations for communities at risk, ensuring families reach secure locations quickly during hurricanes and disasters."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We deliver emergency food and clean drinking water to displaced families, ensuring essential nutrition and hydration during disaster situations."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Our teams provide urgent medical care, treat injuries and illnesses, and offer mental health support to disaster-affected individuals and families."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "We repair damaged homes, clear debris, restore roads and utilities, and rebuild essential community structures to support long-term recovery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Hurricane hesponse"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our dedicated response teams reach disaster zones within hours, delivering life-saving essentials like food, water, shelter, and urgent medical care. By partnering with trusted local networks, we work swiftly to clear debris, restore electricity and clean water, and reopen critical services—helping affected families recover faster and rebuild their lives with safety, dignity, and renewed hope for the future."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Recovery Support"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our Resilience & Recovery Support focuses on helping disaster-affected communities rebuild stronger. We provide housing repairs, restore vital services, and create livelihood opportunities. Mental health counseling and skill training empower survivors to recover emotionally and economically. By fostering resilience and preparedness, we ensure communities are better equipped to withstand future crises and thrive beyond recovery."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "How You Can Help:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Donate:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Your contributions directly support our food distribution programs and sustainable farming initiatives."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Support relief:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Help communities recover and rebuild by donating, volunteering, or spreading awareness"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Fundraise:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Start a fundraiser to help feed those in need by raising money or collecting food donations from your community."
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Share Support:",
+                  "bold": true
+                },
+                {
+                  "type": "text",
+                  "text": " Spread the word to raise awareness, inspire support, and boost relief efforts for those in urgent need."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Education for every child",
+      "slug": "education-for-every-child",
+      "summary": "Daxen provides essential mental health support in crisis zones, offering counseling, community programs, and trained volunteers to help individuals heal, regain strength, and rebuild hope.",
+      "image": "Frame-2147224780-1.jpg",
+      "date": "2026-02-27",
+      "readingTime": "5min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Healing hearts after tragedy",
+      "slug": "healing-hearts-after-tragedy",
+      "summary": "Daxen provides essential mental health support in crisis zones, offering counseling, community programs, and trained volunteers to help individuals heal, regain strength, and rebuild hope.",
+      "image": "Frame-2147224780.jpg",
+      "date": "2026-02-27",
+      "readingTime": "6min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rebuilding hope after disasters",
+      "slug": "rebuilding-hope-after-disasters",
+      "summary": "Daxen provides essential mental health support in crisis zones, offering counseling, community programs, and trained volunteers to help individuals heal, regain strength, and rebuild hope.",
+      "image": "blog_image_seven.webp",
+      "date": "2025-11-08",
+      "readingTime": "8min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mental health support in crisis zones",
+      "slug": "mental-health-support-in-crisis-zones-2",
+      "summary": "Learn how your support delivers emergency food, shelter, and medical aid fast.",
+      "image": "blog_image_one.webp",
+      "date": "2025-11-08",
+      "readingTime": "5min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Volunteer spotlight sarah’s journey",
+      "slug": "volunteer-spotlight-sarahs-journey",
+      "summary": "Meet Sarah, a dedicated volunteer making a difference in earthquake relief efforts.",
+      "image": "blog_image_two.webp",
+      "date": "2025-11-08",
+      "readingTime": "5min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Importance of clean water access",
+      "slug": "the-importance-of-clean-water-access",
+      "summary": "Why clean water is critical in disaster zones and how your donations help supply it.",
+      "image": "blog_image_three.webp",
+      "date": "2025-11-08",
+      "readingTime": "8min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mental health support in crisis zones",
+      "slug": "mental-health-support-in-crisis-zones",
+      "summary": "Providing counseling and trauma care to survivors facing emotional challenges.",
+      "image": "blog_image_four.webp",
+      "date": "2025-11-08",
+      "readingTime": "5min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Technology in disaster relief efforts",
+      "slug": "technology-in-disaster-relief-efforts",
+      "summary": "How innovative tools help us respond faster and coordinate aid more effectively.",
+      "image": "blog_image_five.webp",
+      "date": "2025-11-08",
+      "readingTime": "6min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ensuring transparency in aid distribution",
+      "slug": "ensuring-transparency-in-aid-distribution",
+      "summary": "We are committed to full transparency, making sure aid is delivered fairly reaches those in need.",
+      "image": "blog_image_six.webp",
+      "date": "2025-11-08",
+      "readingTime": "9min read",
+      "content": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, we believe that helping people is more than providing food, shelter, or medical aid — it’s also about nurturing their mental well-being. In crisis zones, trauma, stress, and anxiety often go unnoticed, yet they have long-term effects on individuals and communities. Through our mental health support programs, we aim to provide care, guidance, and hope to those who need it most."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Mental health matters"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In crisis zones, trauma and stress can deeply affect individuals and communities. Untreated mental health issues may lead to long-term emotional, social, and physical challenges. Providing counseling, support, and education helps people cope, regain resilience, and rebuild their lives with hope and confidence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Long-Term Water Solutions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Beyond immediate relief, Daxen focuses on long-term solutions to ensure sustainable access to clean water. We install wells, set up purification systems, and create community water points, allowing families to safely access drinking water even after disasters pass. These initiatives help communities rebuild their lives"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Our approach at daxen"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional counseling to heal emotional trauma"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Empowering communities through mental health support"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immediate support for crisis mental health"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Equipping volunteers to Provide lasting support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Ongoing support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "At Daxen, our commitment doesn’t end with immediate aid. We provide continuous mental health support through follow-up counseling, community programs, and regular check-ins. This ongoing care helps individuals and families in crisis zones maintain emotional stability, build resilience, and recover fully, ensuring long-term well-being and hope for the future."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

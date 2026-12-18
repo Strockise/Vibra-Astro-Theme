@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ServiceDetailsSection from '../../components/sections/service-details/ServiceDetailsSection.astro';
+import CtaSection from '../../components/sections/shared/CtaSection.astro';
+import { getServices, type ServiceEntry } from '../../lib/content';
+
+/** One page per Strapi service: /service/<slug> */
+export async function getStaticPaths() {
+  return (await getServices()).map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props as { entry: ServiceEntry };
+---
+
+<BaseLayout pageId="68ae6799f35e75189e057d58" title={entry.title} description={entry.summary} image={entry.image?.src}>
+  <ServiceDetailsSection entry={entry} />
+  <CtaSection />
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+/** Blog card of the Blog page grid. Data comes from the Strapi `blogs` collection. */
+import { formatDate, type BlogEntry } from '../../lib/content';
+
+interface Props {
+  blog: BlogEntry;
+}
+const { blog } = Astro.props;
+const href = `/blogs/${blog.slug}`;
+---
+
+<div role="listitem" class="blog-card blog-page w-dyn-item">
+  <div data-w-id="e8cccae6-9fb5-600e-0162-aaa958f9e0f5" class="blog-link-wrapper">
+    <a aria-label="Blog Image Block" href={href} class="blog-image-block w-inline-block">
+      {
+        blog.image && (
+          <img
+            src={blog.image.src}
+            srcset={blog.image.srcset}
+            sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
+            loading="lazy"
+            style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+            data-w-id="e8cccae6-9fb5-600e-0162-aaa958f9e0f7"
+            alt={blog.image.alt}
+            class="blog-image is-blog"
+          />
+        )
+      }
+    </a>
+  </div>
+  <div class="blog-texts-wrapper">
+    <div class="blog-info-block">
+      <p class="blog-info-text">{formatDate(blog.date)}</p>
+      <div class="blog-info-dot"></div>
+      <p class="blog-info-text">{blog.readingTime}</p>
+    </div>
+    <a aria-label="Blog Title Block" href={href} class="blog-title-block blog w-inline-block">
+      <h2 class="blog-title">{blog.title}</h2>
+    </a>
+  </div>
+</div>

@@ -1,0 +1,56 @@
+---
+/** Service row (Home and Service pages). Data comes from the Strapi `services` collection. */
+import type { ServiceEntry } from '../../lib/content';
+
+interface Props {
+  service: ServiceEntry;
+}
+const { service } = Astro.props;
+const href = `/service/${service.slug}`;
+---
+
+<div data-w-id="bcda2fa1-4287-8818-fea9-7d3792beeb48" role="listitem" class="service-item w-dyn-item">
+  <div class="service-item-left-contents-block">
+    <div class="service-item-order-block">
+      <p class="service-order body-text-default">{service.number}</p>
+    </div>
+    <a href={href} class="service-title-block w-inline-block">
+      <h3 class="service-title">{service.title}</h3>
+    </a>
+  </div>
+  <a href={href} class="service-image-block w-inline-block">
+    {
+      service.image && (
+        <img
+          src={service.image.src}
+          srcset={service.image.srcset}
+          sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
+          loading="lazy"
+          alt="Service Image"
+          class="service-image"
+        />
+      )
+    }
+  </a>
+  <div class="service-item-right-contents-block">
+    <div class="service-summary-block">
+      <p class="service-summary">{service.summary}</p>
+    </div>
+    <a href={href} aria-label={service.title} class="service-button w-inline-block">
+      <div class="service-button-icon-block">
+        <div class="service-button-icon w-embed">
+          <svg width="11" height="10" viewBox="0 0 11 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_23050_2709)">
+              <path d="M1.45312 4.67428H9.14542M9.14542 4.67428L5.29929 0.828125M9.14542 4.67428L5.29929 8.52045" stroke="currentColor" stroke-width="1.53846" stroke-linecap="round"></path>
+            </g>
+            <defs>
+              <clipPath id="clip0_23050_2709">
+                <rect width="10.7692" height="10" fill="currentColor"></rect>
+              </clipPath>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </a>
+  </div>
+</div>

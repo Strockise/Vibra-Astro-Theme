@@ -1,0 +1,26 @@
+{
+  "name": "vibra-astro-theme",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Vibra – disaster relief and nonprofit theme for Astro, with services, causes and blog posts managed in Strapi",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "strapi:snapshot": "node scripts/strapi-snapshot.mjs",
+    "check:fingerprints": "node scripts/check-fingerprints.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,28 @@
+---
+/** Service card with thumbnail and hover icon (Home Two). Data comes from the Strapi `services` collection. */
+import type { ServiceEntry } from '../../lib/content';
+
+interface Props {
+  service: ServiceEntry;
+}
+const { service } = Astro.props;
+---
+
+<div role="listitem" class="service-collection-item w-dyn-item">
+  <div data-w-id="3ad4e057-8ce4-1077-fbf9-1ea29ff46f7f" style="opacity:0" class="service-card-item-block">
+    <a aria-label="Service Item Link Block" data-w-id="6f9ef378-f613-2f0e-fb11-2593815238d9" href={`/service/${service.slug}`} class="service-item-link-block w-inline-block">
+      {service.thumbnail && <img src={service.thumbnail.src} loading="lazy" alt="Service Thumbnail" class="service-thumbnail" />}
+      <div class="service-item-content-block">
+        <div style="background-color:rgb(0,29,33)" class="service-item-icon-block">
+          {service.icon && <img src={service.icon.src} loading="lazy" style="opacity:1" alt="" class="service-item-icon is-1" />}
+          {service.iconHover && <img src={service.iconHover.src} loading="lazy" style="opacity:0" alt="Service Item Icon" class="service-item-icon is-2" />}
+        </div>
+        <div class="service-item-text-block">
+          <h3 style="color:rgb(0,29,33)" class="service-item-title">{service.title}</h3>
+          <p style="color:rgb(0,29,33)" class="service-item-summary">{service.summary}</p>
+        </div>
+      </div>
+      <div style="background-color:rgb(228,228,229)" class="service-thumbnail-overlay"></div>
+    </a>
+  </div>
+</div>

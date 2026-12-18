@@ -1,0 +1,32 @@
+---
+import BlogCard from '../../cards/BlogCard.astro';
+import { getBlogs } from '../../../lib/content';
+
+const items = (await getBlogs()).slice(0, 3);
+---
+
+      <section class="blog-section">
+        <div class="w-layout-blockcontainer main-container w-container">
+          <div class="blog-contets-wrapper">
+            <div class="section-header-block center-all">
+              <div data-w-id="d1c4b380-7641-1d16-04ff-838f9fe2a3c8" style="opacity:0;-webkit-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(0.9, 0.9, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="section-tag-block">
+                <div class="tag-circle"></div>
+                <div class="tag-text">our blog</div>
+              </div>
+              <div class="section-title-block margin-top max-width">
+                <h2 class="section-title">Real stories that reflect daxen’s impact</h2>
+              </div>
+            </div>
+            <div class="blog-cards-wrapper top-gap w-dyn-list">
+              <div role="list" class="blog-cards-block w-dyn-items">
+                {items.map((item) => <BlogCard blog={item} />)}
+              </div>
+              {items.length === 0 && (
+                <div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>

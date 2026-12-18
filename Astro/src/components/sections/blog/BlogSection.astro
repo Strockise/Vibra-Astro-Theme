@@ -1,0 +1,33 @@
+---
+import BlogGridCard from '../../cards/BlogGridCard.astro';
+import { getBlogs } from '../../../lib/content';
+
+const items = await getBlogs();;
+---
+
+      <section class="blog-section is-page">
+        <div class="w-layout-blockcontainer main-container w-container">
+          <div class="blog-contets-wrapper">
+            <div class="section-header-block center-all">
+              <div class="display-title-block is-blog">
+                <h1 class="display-title">Real stories of hope and disaster relief</h1>
+              </div>
+              <div data-w-id="9e27f0fc-2d29-e5da-b1b8-4c92edc16ed8" style="opacity:0" class="section-summary-block is-blog top-16px">
+                <p class="section-summary-block">Read inspiring stories of resilience and recovery from disaster-affected communities, showing how your support provides urgent aid, essential resources, and lasting hope to rebuild lives</p>
+              </div>
+            </div>
+            <div class="blog-cards-wrapper is-page">
+              <div class="blog-cards-wrapper w-dyn-list">
+                <div role="list" class="blog-cards-block is-grid w-dyn-items">
+                  {items.map((item) => <BlogGridCard blog={item} />)}
+                </div>
+                {items.length === 0 && (
+                  <div class="w-dyn-empty">
+                    <div>No items found.</div>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>

@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogDetailsSection from '../../components/sections/blog-details/BlogDetailsSection.astro';
+import BlogSection from '../../components/sections/blog-details/BlogSection.astro';
+import CtaSection from '../../components/sections/shared/CtaSection.astro';
+import { getBlogs, type BlogEntry } from '../../lib/content';
+
+/** One page per Strapi blog post: /blogs/<slug> */
+export async function getStaticPaths() {
+  return (await getBlogs()).map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props as { entry: BlogEntry };
+---
+
+<BaseLayout pageId="68e348a4450006447ac3a398" title={entry.title} description={entry.summary} image={entry.image?.src} type="article">
+  <BlogDetailsSection entry={entry} />
+  <BlogSection current={entry.slug} />
+  <CtaSection />
+</BaseLayout>
