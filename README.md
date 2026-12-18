@@ -2,6 +2,8 @@
 
 A disaster relief and nonprofit theme for **Astro 7**, with services, causes and blog posts managed in **Strapi 5**.
 
+**Live demo:** https://vibra-astro-theme.vercel.app · **Repository:** https://github.com/Strockise/Vibra-Astro-Theme
+
 | Folder | What it is |
 | :-- | :-- |
 | [`Astro/`](Astro) | The Astro theme (pages, components, styles). See [Astro/README.md](Astro/README.md). |

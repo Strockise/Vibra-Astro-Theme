@@ -2,6 +2,8 @@
 
 Vibra is a disaster relief and nonprofit theme for **Astro 7**. Services, causes (projects) and blog posts are managed in **Strapi 5** (see [`../Strapi`](../Strapi)).
 
+**Live demo:** https://vibra-astro-theme.vercel.app · **Repository:** https://github.com/Strockise/Vibra-Astro-Theme
+
 ## Pages
 
 | Route | Page |
